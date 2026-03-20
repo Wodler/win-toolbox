@@ -1,0 +1,11 @@
+{
+  "hostname_key": "SYSTEM\\CurrentControlSet\\Control\\ComputerName\\ComputerName",
+  "registry_tasks": [
+    {
+      "name": "Credential Guard Deaktivieren",
+      "path": "SYSTEM\\CurrentControlSet\\Control\\Lsa",
+      "key": "LsaCfgFlags",
+      "value": 0
+    }
+  ]
+}
